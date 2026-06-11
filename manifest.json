@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Finviz Ticker Exporter",
+  "version": "1.0.0",
+  "description": "Extract Ticker column from Finviz screener and copy/download.",
+  "action": {
+    "default_title": "Export Finviz Tickers",
+    "default_popup": "popup.html"
+  },
+  "permissions": ["activeTab", "scripting", "clipboardWrite", "downloads"],
+  "host_permissions": ["*://*.finviz.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["*://*.finviz.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

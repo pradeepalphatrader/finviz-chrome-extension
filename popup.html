@@ -1,0 +1,47 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Finviz Ticker Exporter</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <h3>Finviz Ticker Exporter</h3>
+
+    <div class="controls">
+      <label class="row">
+        Scope:
+        <select id="scope">
+          <option value="all">All tickers</option>
+          <option value="page">This page only</option>
+        </select>
+      </label>
+
+      <label class="row">
+        Format:
+        <select id="format">
+          <option value="comma">Comma (AAA,BBB)</option>
+          <option value="newline">Newline (AAA↵BBB)</option>
+          <option value="twitter">X ($AAA $BBB)</option>
+        </select>
+      </label>
+
+      <div class="row">
+        <button id="fetch">Fetch</button>
+        <button id="copy">Copy</button>
+        <button id="download">Download .txt</button>
+      </div>
+    </div>
+
+    <div id="status">Ready.</div>
+    <div id="tweet-meter" style="font-size:12px;color:#555;display:none;">
+      Length: <span id="tweet-chars">0</span>/280
+    </div>
+
+    <textarea id="output" rows="8" spellcheck="false" placeholder="Tickers appear here…"></textarea>
+
+    <small>Tip: “All pages” fetches each results page using the current Finviz URL and aggregates unique tickers.</small>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
