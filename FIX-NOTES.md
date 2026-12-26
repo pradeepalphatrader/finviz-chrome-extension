@@ -1,3 +1,7 @@
+# Icon update — 1.1.1
+
+Adds an original dark/green chart-and-copy icon for the toolbar, extension manager and popup. Reload the extension in each browser to apply.
+
 # Finviz Copy reliability fix — 1.1.0
 
 Updated the existing `finviz-chrome-extension` folder loaded by Comet.

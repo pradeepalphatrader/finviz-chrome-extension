@@ -1,7 +1,11 @@
 {
   "name": "finviz-ticker-exporter",
   "private": true,
-  "version": "1.1.0",
-  "scripts": { "test": "node --test tests/*.test.cjs" },
-  "devDependencies": { "linkedom": "0.18.12" }
+  "version": "1.1.1",
+  "scripts": {
+    "test": "node --test tests/*.test.cjs"
+  },
+  "devDependencies": {
+    "linkedom": "0.18.12"
+  }
 }

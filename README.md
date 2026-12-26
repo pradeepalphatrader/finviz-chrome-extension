@@ -1,4 +1,4 @@
-# Finviz Ticker Exporter 1.1.0
+# Finviz Ticker Exporter 1.1.1
 
 Copy ticker symbols from Finviz **stock and ETF screeners** in Comet or Chrome.
 The default **This page only** scope reads the current results page. Choose comma,
