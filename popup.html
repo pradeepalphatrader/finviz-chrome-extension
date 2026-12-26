@@ -12,8 +12,8 @@
       <label class="row">
         Scope:
         <select id="scope">
-          <option value="all">All tickers</option>
           <option value="page">This page only</option>
+          <option value="all">All pages</option>
         </select>
       </label>
 
@@ -40,7 +40,7 @@
 
     <textarea id="output" rows="8" spellcheck="false" placeholder="Tickers appear here…"></textarea>
 
-    <small>Tip: “All pages” fetches each results page using the current Finviz URL and aggregates unique tickers.</small>
+    <small>Click Copy to fetch and copy fresh tickers. Default: this page. Choose All pages for the full screener.</small>
 
     <script src="popup.js"></script>
   </body>
